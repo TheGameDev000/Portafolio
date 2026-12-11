@@ -1,6 +1,7 @@
 # Portafolio
 
 ```
+```
 
 ## Dónde editar
 - `src/data/profile.js`  → nombre, intro, enlaces, habilidades.
